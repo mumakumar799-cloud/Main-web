@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Continue to Razorpay</title>
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#090909;color:#fff;display:flex;justify-content:center;align-items:center;min-height:100vh;background:radial-gradient(circle at top,#6f3cff,#090909 60%)}
+.card{width:min(92%,460px);background:#151515;border:1px solid #5b31d6;border-radius:24px;padding:24px;box-shadow:0 0 30px rgba(120,70,255,.25);animation:fade .6s}
+@keyframes fade{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+h1{text-align:center;margin:0 0 8px}
+.langbox{display:flex;background:#222;border-radius:14px;padding:5px;margin:18px 0}
+.langbox button{flex:1;padding:12px;border:0;border-radius:10px;background:transparent;color:#fff;font-weight:bold;cursor:pointer;transition:.3s}
+.langbox button.active{background:linear-gradient(90deg,#6f3cff,#b36cff)}
+.lock{font-size:54px;text-align:center;margin:12px 0;animation:pulse 2s infinite}
+@keyframes pulse{50%{transform:scale(1.08)}}
+.info{background:#1c1c1c;border-radius:16px;padding:16px;line-height:1.7}
+.note{margin-top:14px;background:#24163f;padding:14px;border-left:4px solid #9d6cff;border-radius:10px}
+.buttons{display:flex;gap:10px;margin-top:20px}
+.buttons button{flex:1;padding:14px;border-radius:12px;border:0;font-weight:bold;cursor:pointer}
+.cancel{background:#333;color:#fff}
+.cont{background:linear-gradient(90deg,#6f3cff,#b36cff);color:#fff}
+</style>
+</head>
+<body>
+<div class="card">
+<h1 id="title">Continue to Razorpay</h1>
+<p id="sub" style="text-align:center;color:#ccc">Please read before continuing.</p>
+<div class="langbox">
+<button id="en" class="active">English</button>
+<button id="hi">हिन्दी</button>
+</div>
+<div class="lock">🔒</div>
+<div class="info">
+<p id="l1">✔ Your payment will be securely processed through Razorpay.</p>
+<p id="l2">✔ After successful payment, your PDF eBook will be delivered instantly.</p>
+<p id="l3">✔ Your payment details stay encrypted and secure.</p>
+</div>
+<div class="note" id="note">Do not close your browser during payment.</div>
+<div class="buttons">
+<button class="cancel" onclick="history.back()" id="c">Cancel</button>
+<button class="cont" onclick="goPay()" id="p">Continue to Razorpay</button>
+</div>
+</div>
+<script>
+const t={
+en:{title:"Continue to Razorpay",sub:"Please read before continuing.",l1:"✔ Your payment will be securely processed through Razorpay.",l2:"✔ After successful payment, your PDF eBook will be delivered instantly.",l3:"✔ Your payment details stay encrypted and secure.",note:"Do not close your browser during payment.",c:"Cancel",p:"Continue to Razorpay"},
+hi:{title:"Razorpay पर आगे बढ़ें",sub:"कृपया आगे बढ़ने से पहले यह जानकारी पढ़ें।",l1:"✔ आपका भुगतान Razorpay के माध्यम से सुरक्षित रूप से होगा।",l2:"✔ सफल भुगतान के तुरंत बाद आपकी PDF eBook मिल जाएगी।",l3:"✔ आपकी भुगतान जानकारी पूरी तरह सुरक्षित और एन्क्रिप्टेड रहेगी।",note:"भुगतान के दौरान ब्राउज़र बंद न करें।",c:"रद्द करें",p:"Razorpay पर जाएँ"}};
+function setLang(k){
+for(const id of["title","sub","l1","l2","l3","note","c","p"])document.getElementById(id).textContent=t[k][id];
+en.classList.toggle("active",k==="en");hi.classList.toggle("active",k==="hi");
+}
+en.onclick=()=>setLang("en");hi.onclick=()=>setLang("hi");
+function goPay(){window.location.href="YOUR_RAZORPAY_LINK";}
+</script>
+</body>
+</html>

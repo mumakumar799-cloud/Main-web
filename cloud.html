@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title id="pageTitle">Verso — Book Details</title>
+<meta name="description" id="metaDescription" content="Verso — a small, carefully kept shelf of digital first editions. Instant download eBooks.">
+
+<!-- Open Graph / social share preview -->
+<meta property="og:type" content="book">
+<meta property="og:title" id="ogTitle" content="Verso — Book Details">
+<meta property="og:description" id="ogDescription" content="Verso — a small, carefully kept shelf of digital first editions.">
+<meta property="og:image" id="ogImage" content="">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="cloud.css">
+</head>
+<body>
+<div id="loader">
+    <div class="loader"></div>
+    <div class="loading-text">Loading...</div>
+</div>
+<div id="mainContent">
+<!-- ===================== DETAILS PAGE ===================== -->
+<div id="detailsPage">
+
+  <header>
+    <div class="header-inner">
+      <div class="brand"><span>Mr_Newron_</span></div>
+    </div>
+  </header>
+
+  <div class="details-top">
+    <button class="back-btn" onclick="goHome()" aria-label="Go back to shelf">← Back to shelf</button>
+  </div>
+
+  <div class="thumb-strip" id="thumbStrip"></div>
+
+  <div class="main-gallery">
+    <div class="main-gallery-frame" id="mainGalleryFrame" role="button" tabindex="0" aria-label="Open full screen image viewer">
+      <div class="main-track" id="mainTrack"></div>
+    </div>
+  </div>
+
+  <div class="details-body">
+
+    <div class="badge" id="dBadge"></div>
+
+    <h1 class="details-title" id="dTitle"></h1>
+
+    <div class="details-author" id="dAuthor"></div>
+
+    <div class="info-row">
+
+      <div class="info-card">
+        <div class="ic" aria-hidden="true">
+          <img src="/image /star12.svg" alt="" />
+        </div>
+        <div class="lbl">Rating</div>
+        <div class="val" id="dRating"></div>
+      </div>
+
+      <div class="info-card">
+        <div class="ic" aria-hidden="true">
+          <img src="/image /file.svg" alt="">
+        </div>
+        <div class="lbl">Pages</div>
+        <div class="val" id="dPages"></div>
+      </div>
+
+      <div class="info-card">
+        <div class="ic" aria-hidden="true">
+          <img src="/image /book-bookmark.svg" alt="">
+        </div>
+        <div class="lbl">Format</div>
+        <div class="val" id="dFormat"></div>
+      </div>
+
+    </div>
+
+    <div class="price-block">
+      <span class="old" id="dOldPrice"></span>
+      <span class="now" id="dNowPrice"></span>
+    </div>
+
+    <button class="buy-btn" id="buyBtn">Buy Now</button>
+
+    <div class="details-section-title">About This eBook</div>
+
+    <div class="about-ebook">
+      <p id="dDescription"></p>
+    </div>
+
+    <div class="rating-overview">
+      <div>
+        <span class="rating-big" id="dRatingBig"></span>
+        <span id="dRatingCount"></span>
+      </div>
+      <div class="rating-bars" id="ratingBars"></div>
+    </div>
+
+    
+    <div class="reviews-list" id="detailReviews"></div>
+
+    <div class="details-section-title">Preview Pages</div>
+
+    <div class="preview-grid" id="previewGrid"></div>
+
+    <div class="details-section-title">Delivery Information</div>
+
+    <div class="delivery-row">
+
+      <div class="delivery-card">
+        <div class="lbl">Delivery</div>
+        <div class="val">Instant Download</div>
+      </div>
+
+      <div class="delivery-card">
+        <div class="lbl">Language</div>
+        <div class="val" id="dLanguage"></div>
+      </div>
+
+      <div class="delivery-card">
+        <div class="lbl">File Size</div>
+        <div class="val" id="dFileSize"></div>
+      </div>
+
+    </div>
+
+  </div>
+
+  <footer>
+
+    <div class="footer-inner">
+
+      <div>
+        <div class="footer-brand">Mr_<span style="color:var(--purple-bright)">Newron_</span></div>
+        <div class="footer-tag">
+          A small, carefully kept shelf of digital first editions.
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <p>Email : mrnewronofficial@gmail.com</p>
+      </div>
+      <div class="footer-links">
+      
+      </div>
+
+    </div>
+    <div class="footer-inner footer-bottom">
+      whatsapp : +91 8081247160
+    </div>
+
+  </footer>
+
+</div>
+
+<!-- ===================== PAYMENT MODAL ===================== -->
+
+<div id="paymentModal" class="payment-modal">
+
+  <div class="payment-overlay" onclick="closePaymentModal()"></div>
+
+  <div class="payment-box">
+
+    <button
+      class="payment-close"
+      onclick="closePaymentModal()"
+      aria-label="Close">
+      ✕
+    </button>
+
+    <div class="payment-icon">
+      <span>₹</span>
+    </div>
+
+    <div class="payment-label">
+      SECURE CHECKOUT
+    </div>
+
+    <h2>
+      Continue to Razorpay
+    </h2>
+
+    <p class="payment-description">
+      आपको सुरक्षित भुगतान पूरा करने के लिए Razorpay पर भेजा जाएगा।
+      भुगतान पूरा होने के बाद आपको अपनी eBook का access मिलेगा।
+    </p>
+
+    <div class="payment-book">
+
+      <div class="payment-book-info">
+        <span class="payment-small">YOU'RE PURCHASING</span>
+        <strong id="paymentBookTitle"></strong>
+      </div>
+
+      <div
+        class="payment-price"
+        id="paymentBookPrice">
+      </div>
+
+    </div>
+
+    <div class="payment-points">
+
+      <div class="payment-point">
+        <span class="payment-check">✓</span>
+
+        <div>
+          <strong>Secure Payment</strong>
+          <small>Your payment is processed securely.</small>
+        </div>
+      </div>
+
+      <div class="payment-point">
+        <span class="payment-check">✓</span>
+
+        <div>
+          <strong>Instant Access</strong>
+          <small>Get access after successful payment.</small>
+        </div>
+      </div>
+
+      <div class="payment-point">
+        <span class="payment-check">✓</span>
+
+        <div>
+          <strong>Digital eBook</strong>
+          <small>No physical product will be shipped.</small>
+        </div>
+      </div>
+
+    </div>
+    <!-- RAZORPAY PAGE PREVIEW -->
+
+<div class="razorpay-preview">
+
+  <div class="razorpay-preview-head">
+    <div>
+      <strong>Payment Page Preview</strong>
+      <small>Tap to view full screen</small>
+    </div>
+
+    <span>↗</span>
+  </div>
+
+  <div class="razorpay-preview-image"
+       onclick="openPaymentPreview()">
+
+    <img
+      src="Razorpay.jpg"
+      alt="Razorpay payment page preview">
+      
+  </div>
+
+</div>
+
+    <div class="payment-security">
+      🔒 Secure checkout powered by Razorpay
+    </div>
+
+    <div class="payment-actions">
+
+      <button
+        class="payment-cancel"
+        onclick="closePaymentModal()">
+        Cancel
+      </button>
+
+      <button
+        class="payment-continue"
+        onclick="continueRazorpay()">
+
+        Continue to Razorpay
+        <span>→</span>
+
+      </button>
+
+    </div>
+
+  </div>
+
+</div>
+
+<!-- ================= RAZORPAY PREVIEW VIEWER ================= -->
+
+<div id="paymentPreviewViewer">
+
+  <button
+    class="payment-preview-close"
+    onclick="closePaymentPreview(event)"
+    aria-label="Close preview">
+    ✕
+  </button>
+
+  <div class="payment-preview-full">
+    <img
+      src="/image /razorpay-preview.jpg"
+      alt="Razorpay payment page preview">
+  </div>
+
+</div>
+
+<!-- ===================== FULLSCREEN VIEWER ===================== -->
+
+<div id="fsViewer" role="dialog" aria-modal="true" aria-label="Image viewer">
+
+  <button class="fs-close" onclick="closeFs()" aria-label="Close viewer">✕</button>
+
+  <button class="fs-nav fs-prev" onclick="fsPrev()" aria-label="Previous image">‹</button>
+
+  <button class="fs-nav fs-next" onclick="fsNext()" aria-label="Next image">›</button>
+
+  <div class="fs-track" id="fsTrack"></div>
+
+  <div class="fs-counter" id="fsCounter"></div>
+
+</div>
+<script src="books.js"></script>
+<script src="cloud.js"></script>
+
+</div>
+</body>
+</html>
