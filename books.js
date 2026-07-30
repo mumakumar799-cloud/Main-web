@@ -71,7 +71,7 @@ const books = [
 इसे पढ़ते हुए शायद आप दूसरों को नहीं, खुद को पहचानने लगें।
 
 क्योंकि असली सवाल यह नहीं कि आपके अंदर लालच है या नहीं। सवाल यह है— आपके कितने फैसले सच में आपके हैं, और कितने उस आवाज़ के जो आज भी कह रही है—“ थोड़ा और।”`,
-      cover: '/image /man-cover.jpg',
+      cover: '/man-cover.jpg',
       gallery:[
         'man-page1.jpg',
         'man-page4.jpg',
@@ -93,7 +93,7 @@ const books = [
       ratingDist: [72,20,5,2,1],
       bestSeller: true,
       //link: "book.html?id=1",
-      link: "/cloud.html?id=1"
+      link: "./cloud.html?id=1"
     },
     {
   id: 2,
@@ -109,7 +109,7 @@ const books = [
   language: 'English',
   fileSize: '4.2 MB',
   description: 'Ae. Written for people who are tired of performing their goals out loud.',
-  cover: '/image /prem-cover.jpg',
+  cover: 'prem-cover.jpg',
   gallery: [
     'prem-page1.jpg',
     'prem-page4.jpg',
