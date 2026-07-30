@@ -71,13 +71,13 @@ const books = [
 इसे पढ़ते हुए शायद आप दूसरों को नहीं, खुद को पहचानने लगें।
 
 क्योंकि असली सवाल यह नहीं कि आपके अंदर लालच है या नहीं। सवाल यह है— आपके कितने फैसले सच में आपके हैं, और कितने उस आवाज़ के जो आज भी कह रही है—“ थोड़ा और।”`,
-      cover: '/man-cover.jpg',
+      cover: 'man-cover.jpg',
       gallery:[
         'man-page1.jpg',
         'man-page4.jpg',
         'man-page3.jpg',
         'man-page2.jpg',
-        '/image /man-page1.jpg'
+        'man-page1.jpg'
       ],
       preview: [
         'man-page1.jpg',
@@ -109,7 +109,7 @@ const books = [
   language: 'English',
   fileSize: '4.2 MB',
   description: 'Ae. Written for people who are tired of performing their goals out loud.',
-  cover: 'prem-cover.jpg',
+  cover: '/prem-cover.jpg',
   gallery: [
     'prem-page1.jpg',
     'prem-page4.jpg',
@@ -128,7 +128,7 @@ const books = [
   ],
   ratingDist: [72, 20, 5, 2, 1],
   bestSeller: true,
-  link: "/cloud.html?id=2"
+  link: "./cloud.html?id=2"
 },
 {
   id: 3,
@@ -144,26 +144,26 @@ const books = [
   language: 'English',
   fileSize: '4.2 MB',
   description: 'Ae. Written for people who are tired of performing their goals out loud.',
-  cover: '/image /book1-cover.jpg',
+  cover: '/book1-cover.jpg',
   gallery: [
-    '/image /book-page1.jpg',
-    '/image /book-page4.jpg',
-    '/image /book-page3.jpg',
-    '/image /book-page2.jpg',
-    '/image /book-page1.jpg'
+    '/book-page1.jpg',
+    '/book-page4.jpg',
+    '/book-page3.jpg',
+    '/book-page2.jpg',
+    '/book-page1.jpg'
   ],
   preview: [
-    '/image /book-page1.jpg',
-    '/image /book-page4.jpg',
-    '/image /book-page3.jpg',
-    '/image /book-page2.jpg',
-    '/image /book-page4.jpg',
-    '/image /book-page3.jpg',
-    '/image /book-page1.jpg'
+    '/book-page1.jpg',
+    '/book-page4.jpg',
+    '/book-page3.jpg',
+    '/book-page2.jpg',
+    '/book-page4.jpg',
+    '/book-page3.jpg',
+    '/book-page1.jpg'
   ],
   ratingDist: [72, 20, 5, 2, 1],
   bestSeller: true,
-  link: "/cloud.html?id=3"
+  link: "./cloud.html?id=3"
 }]
 
 const BOOKS = books;
